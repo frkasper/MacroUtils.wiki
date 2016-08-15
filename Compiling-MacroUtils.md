@@ -1,4 +1,4 @@
-A simple procedure is explained using the NetBeans:
+A simple procedure is explained using NetBeans:
 
 1. Download the wanted repository from GitHub;
 
