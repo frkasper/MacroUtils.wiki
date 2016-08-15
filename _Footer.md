@@ -1,1 +1,1 @@
-Click here for the Frequently Asked Questions.
+MacroUtils can also be found in the [MacroHUT](http://macrohut.cd-adapco.com) portal.
