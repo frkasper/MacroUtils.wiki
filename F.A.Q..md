@@ -4,7 +4,13 @@ An experienced programmer will use any IDE. For beginners, [NetBeans](https://ne
 
 ## How do I compile MacroUtils as a JAR file?
 
-Read this [[page|Compiling MacroUtils]] for more information.
+A simple procedure is explained below using NetBeans:
+
+1. Download the wanted repository from GitHub;
+1. Create a new Project in NetBeans using existing sources;
+1. Add the STAR-CCM+ libraries to the current Project;
+1. Compile the Project using Shift-F11 shortcut;
+1. MacroUtils.jar should be available in the **dist** folder.
 
 ## How do I add the MacroUtils.jar file as a library in NetBeans?
 
