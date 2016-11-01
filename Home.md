@@ -15,4 +15,7 @@ Thank you for using MacroUtils. Hopefully it will help you as have been helping 
 1. From STAR-CCM+ v11.02 onwards, MacroUtils is then able to be used as a general library, eliminating the limitation aforementioned. 
 1. The very single and heavy JAVA file with ~16,500 lines was refactored from the scratch and split into several different files. Therefore, building a JAR file from is extremely recommended when applying it on a real project.
 
-## Click [[here|F.A.Q.]] for the Frequently Asked Questions.
+## More Information
+
+1. Click [[here|F.A.Q.]] for the Frequently Asked Questions.
+1. Want to code your Simulation Assistant using MacroUtils APIs? Click [[here|MacroUtils and Simulation Assistants.]] to find more.
