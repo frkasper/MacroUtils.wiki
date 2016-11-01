@@ -1,0 +1,1 @@
+Using MacroUtils within your Simulation Assistant (SA) is quite easy.
