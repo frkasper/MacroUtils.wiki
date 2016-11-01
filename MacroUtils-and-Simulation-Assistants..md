@@ -1,4 +1,4 @@
-Using MacroUtils within your Simulation Assistant (SA) is quite easy. As a matter of fact, in this repository one can find SA examples in the _simassistants_ folder.
+Using MacroUtils to help coding your Simulation Assistant (SA) is quite easy. As a matter of fact, in this repository one can find SA examples in the _simassistants_ folder.
 
 ## Simple Procedure
 
