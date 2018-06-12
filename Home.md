@@ -19,3 +19,4 @@ Thank you for using MacroUtils. I hope this library will help you as has been he
 
 1. Click [[here|F.A.Q.]] for the Frequently Asked Questions.
 1. Want to code your Simulation Assistant using MacroUtils APIs? Click [[here|MacroUtils and Simulation Assistants.]] to find more.
+1. Check what are the current coding conventions used in MacroUtils [[here|Coding conventions]].
