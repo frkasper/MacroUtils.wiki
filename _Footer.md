@@ -1,1 +1,1 @@
-MacroUtils can also be found in the [MacroHUT](http://macrohut.cd-adapco.com) portal.
+MacroUtils can also be found in the [MacroHUT](http://macrohut.cd-adapco.com) portal. **EDIT: portal is offline**
