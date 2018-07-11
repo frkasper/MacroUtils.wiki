@@ -22,7 +22,7 @@ Once you have a MacroUtils JAR file just point it to the User Macro Classpath un
 
 ## Where do I get the support files for the MacroUtils demos?
 
-The support files are attached in the posts of the [MacroHUT](http://macrohut.cd-adapco.com) forum.
+The support files are attached along with release files (since v13.04).
 
 ## STAR-CCM+ seems to be in busy state when playing macro that imports MacroUtils methods. What is happening?
 
