@@ -12,8 +12,9 @@ Thank you for using MacroUtils. I hope this library will help you as has been he
 1. MacroUtils was originally written using STAR-CCM+ v7.02 libraries;
 1. Everything was coded in a single JAVA file and macros that were supposed to play in STAR-CCM+ were always extending the Public Class of MacroUtils;
 1. The MacroUtils initiative grew a lot of over the years and releases. At some point, in STAR-CCM+ v10.04 series, I have decided to refactor MacroUtils because it was not possible to use this library when writing Simulation Assistants;
-1. From STAR-CCM+ v11.02 onwards, MacroUtils is able to be used as a general library, eliminating the limitation aforementioned. 
-1. The very single and heavy JAVA file with ~16,500 lines was refactored from the scratch and split into several different files. Therefore, building a JAR file from the source code is extremely recommended when applying it on a real project.
+1. From STAR-CCM+ v11.02 onwards, MacroUtils is able to be used as a general library, eliminating the limitation aforementioned;
+1. The very single and heavy JAVA file with ~16,500 lines was refactored from the scratch and split into several different files. Therefore, building a JAR file from the source code is extremely recommended when applying it on a real project;
+1. Starting from STAR-CCM+ v14.06, or Simcenter STAR-CCM+ 2019.3, MacroUtils added support for gradle compilations.
 
 ## More Information
 
