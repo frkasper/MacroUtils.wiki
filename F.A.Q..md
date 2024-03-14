@@ -18,7 +18,7 @@ A simple procedure is explained below using NetBeans:
 
 1. Clone or Download MacroUtils source from GitHub -- e.g.: in `D:\MacroUtils`;
 1. Put STAR-CCM+ libraries in `..\libs_STAR-CCM+`, relative to MacroUtils source. Or, in this case: `D:\libs_STAR-CCM+`;
-1. Export a `JAVA_HOME` environment variable -- e.g.: `set JAVA_HOME=D:\jdk\win64\jdk11.0.3`;
+1. Export a `JAVA_HOME` environment variable according to the required JDK -- e.g.: `set JAVA_HOME=D:\jdk\win64\jdk17.0.8`;
 1. Go to MacroUtils folder and issue `gradlew.bat build` -- gradle will install itself automatically the very first time;
 1. The jar files should be ready to use under ``build/libs`` sub-folders in each project.
 
